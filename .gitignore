@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# personal files, never upload these
+*.pdf
+*.docx
+my_cv*
+tests/private/
